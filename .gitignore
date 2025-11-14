@@ -1,0 +1,33 @@
+# Build artifacts
+build/
+*.o
+*.d
+
+# Executables
+bin/pe-executor
+app
+
+# LSP and tooling
+compile_commands.json
+.cache/
+.clangd/
+
+# Sanitizer outputs
+*.log
+vgcore.*
+core
+
+# Editor files
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

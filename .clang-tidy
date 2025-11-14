@@ -1,0 +1,30 @@
+# clang-tidy configuration for pe-executor
+# Static analysis and linting rules
+
+Checks: >
+  -*,
+  bugprone-*,
+  cert-*,
+  clang-analyzer-*,
+  concurrency-*,
+  misc-*,
+  modernize-*,
+  performance-*,
+  portability-*,
+  readability-*,
+  -readability-magic-numbers,
+  -readability-identifier-length,
+  -cert-err33-c,
+  -modernize-macro-to-enum
+
+WarningsAsErrors: ''
+
+CheckOptions:
+  - key: readability-function-cognitive-complexity.Threshold
+    value: '50'
+  - key: readability-function-size.LineThreshold
+    value: '200'
+  - key: readability-braces-around-statements.ShortStatementLines
+    value: '2'
+  - key: performance-move-const-arg.CheckTriviallyCopyableMove
+    value: 'false'
